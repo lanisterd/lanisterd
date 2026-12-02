@@ -19,7 +19,6 @@
 </div>
 
 
-> *I love cyber space danx1338*
 
 ### Operating Systems
 <div align="center">
@@ -40,8 +39,6 @@
 ---
 
 ## 📊 Commitment to Security (since 2023)
-
-> **Simulated full green commit grid below – representing daily dedication to cybersecurity and Linux.**
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=lanisterd&theme=react-dark&hide_border=true&bg_color=0D1117&color=00FF41&line=00FF41&point=00FF41" alt="GitHub Activity Graph" />
